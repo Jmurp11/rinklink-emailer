@@ -3,7 +3,7 @@ import { CommonModule } from '@angular/common';
 import { Router } from '@angular/router';
 import { ButtonModule } from 'primeng/button';
 import { CardModule } from 'primeng/card';
-import { HealthCheckService } from '@hockey-team-scheduler/shared-data-access';
+import { HealthCheckService } from '../shared/health-check.service';
 
 @Component({
   selector: 'app-api-error',

@@ -1,5 +1,5 @@
 import { inject, Injectable } from '@angular/core';
-import { SupabaseService } from '@hockey-team-scheduler/shared-data-access';
+import { SupabaseService } from '../shared/supabase.service';
 import { Contact } from '../types/contact.type';
 
 @Injectable({ providedIn: 'root' })

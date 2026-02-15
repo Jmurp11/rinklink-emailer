@@ -1,40 +1,40 @@
 {
   "name": "rinklink-emailer",
-  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "$schema": "node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
   "prefix": "app",
-  "sourceRoot": "apps/rinklink-emailer/src",
+  "sourceRoot": "src",
   "tags": ["scope:emailer", "type:application"],
   "targets": {
     "build": {
       "executor": "@angular-devkit/build-angular:application",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/apps/rinklink-emailer",
-        "index": "apps/rinklink-emailer/src/index.html",
-        "browser": "apps/rinklink-emailer/src/main.ts",
+        "outputPath": "dist/rinklink-emailer",
+        "index": "src/index.html",
+        "browser": "src/main.ts",
         "polyfills": [],
-        "tsConfig": "apps/rinklink-emailer/tsconfig.app.json",
+        "tsConfig": "tsconfig.app.json",
         "inlineStyleLanguage": "scss",
         "stylePreprocessorOptions": {
-          "includePaths": ["libs/shared/ui/src/lib/scss", "libs"]
+          "includePaths": ["src/app/shared/scss", "src"]
         },
         "preserveSymlinks": true,
         "assets": [
           {
             "glob": "**/*",
-            "input": "apps/rinklink-emailer/public"
+            "input": "public"
           }
         ],
-        "styles": ["apps/rinklink-emailer/src/styles.scss"],
+        "styles": ["src/styles.scss"],
         "scripts": []
       },
       "configurations": {
         "production": {
           "fileReplacements": [
             {
-              "replace": "apps/rinklink-emailer/src/app/environments/environment.ts",
-              "with": "apps/rinklink-emailer/src/app/environments/environment.prod.ts"
+              "replace": "src/app/environments/environment.ts",
+              "with": "src/app/environments/environment.prod.ts"
             }
           ],
           "budgets": [
@@ -94,14 +94,14 @@
     "lint": {
       "executor": "@nx/eslint:lint",
       "options": {
-        "lintFilePatterns": ["apps/rinklink-emailer/**/*.ts", "apps/rinklink-emailer/**/*.html"]
+        "lintFilePatterns": ["src/**/*.ts", "src/**/*.html"]
       }
     },
     "test": {
       "executor": "@nx/jest:jest",
       "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
       "options": {
-        "jestConfig": "apps/rinklink-emailer/jest.config.ts",
+        "jestConfig": "jest.config.ts",
         "passWithNoTests": true
       },
       "configurations": {

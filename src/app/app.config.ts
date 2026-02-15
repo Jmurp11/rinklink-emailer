@@ -8,10 +8,8 @@ import {
 } from '@angular/core';
 import { provideAnimationsAsync } from '@angular/platform-browser/animations/async';
 import { Router, provideRouter } from '@angular/router';
-import {
-  APP_CONFIG,
-  HealthCheckService,
-} from '@hockey-team-scheduler/shared-data-access';
+import { APP_CONFIG } from './shared/app-config.token';
+import { HealthCheckService } from './shared/health-check.service';
 import Lara from '@primeng/themes/lara';
 import { FilterMatchMode, MessageService } from 'primeng/api';
 import { providePrimeNG } from 'primeng/config';

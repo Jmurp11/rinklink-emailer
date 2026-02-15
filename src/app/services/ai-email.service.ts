@@ -1,7 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
-import { APP_CONFIG } from '@hockey-team-scheduler/shared-data-access';
+import { APP_CONFIG } from '../shared/app-config.token';
 
 export interface GeneratedEmail {
   subject: string;
